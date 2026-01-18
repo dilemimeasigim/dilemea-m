@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>Bir Ömürlük Soru</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600&family=Great+Vibes&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<audio id="bg-music" src="Murat Boz &amp; Ebru Gündeş - Gün Ağardı [GXcWgtvMbGc].mp3"></audio>
+<div id="app">
+<section class="screen screen-intro active" id="intro-screen">
+<div class="intro-content">
+<div class="intro-subtitle">Hazır mısın?</div>
+<button id="start-btn" class="primary-button primary-button-large">Git</button>
+</div>
+</section>
+<section class="screen screen-photos" id="photos-screen">
+<div class="photos-overlay"></div>
+<div id="photos-container" class="photos-container"></div>
+</section>
+<section class="screen screen-texts" id="texts-screen">
+<div id="text-container" class="text-line"></div>
+</section>
+<section class="screen screen-proposal" id="proposal-screen">
+<div class="proposal-content">
+<div id="background-hearts" class="background-hearts"></div>
+<h1 class="proposal-question">Benimle bir ömür<br>boyu birlikte olur musun?</h1>
+<div class="proposal-buttons">
+<button id="yes-btn" class="primary-button yes-button">Evet, bir ömür</button>
+<button id="no-btn" class="secondary-button no-button">Şimdilik hayır</button>
+</div>
+</div>
+</section>
+<div id="celebration-overlay">
+<div class="celebration-inner">
+<div class="celebration-message-main">Evet dediğin an</div>
+<div class="celebration-message-sub">Kalbim bir kez daha sana ait oldu</div>
+</div>
+</div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
+
